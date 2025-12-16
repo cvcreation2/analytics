@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Analytics",
+  "description": "A full-stack responsive dashboard visualizing sales data with Python backend logic and Gemini AI-powered insights.",
+  "requestFramePermissions": []
+}
